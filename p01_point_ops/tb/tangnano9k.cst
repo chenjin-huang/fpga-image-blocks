@@ -1,0 +1,24 @@
+// Pin assignment for synth_top on Tang Nano 9K (QN88). Pins 52 = 27 MHz clock, 4 = button S1.
+// Other pins are header I/O; only used so place-and-route can run.
+IO_LOC "clk" 52;
+IO_LOC "rst" 4;
+IO_LOC "cfg_sin" 25;
+IO_LOC "cfg_shift" 26;
+IO_LOC "pix_in[0]" 27;
+IO_LOC "pix_in[1]" 28;
+IO_LOC "pix_in[2]" 29;
+IO_LOC "pix_in[3]" 30;
+IO_LOC "pix_in[4]" 33;
+IO_LOC "pix_in[5]" 34;
+IO_LOC "pix_in[6]" 40;
+IO_LOC "pix_in[7]" 35;
+IO_LOC "valid_in" 41;
+IO_LOC "pix_out[0]" 42;
+IO_LOC "pix_out[1]" 51;
+IO_LOC "pix_out[2]" 53;
+IO_LOC "pix_out[3]" 54;
+IO_LOC "pix_out[4]" 55;
+IO_LOC "pix_out[5]" 56;
+IO_LOC "pix_out[6]" 57;
+IO_LOC "pix_out[7]" 68;
+IO_LOC "valid_out" 69;

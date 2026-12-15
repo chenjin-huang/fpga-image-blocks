@@ -1,0 +1,17 @@
+Target: GW1NR-LV9QN88PC6/I5 (GW1N-9C), board clock 27 MHz
+
+Resources (after place-and-route):
+  IOB:      22/    276     7%
+  LUT4:     521/   8640     6%
+  ALU:      86/   6480     1%
+  DFF:      86/   6480     1%
+  BSRAM:       0/     26     0%
+  ALU54D:       0/     10     0%
+  MULTADDALU18X18:       0/     10     0%
+  MULTALU18X18:       0/     10     0%
+  MULTALU36X18:       0/     10     0%
+  MULT36X36:       0/      5     0%
+  MULT18X18:       0/     20     0%
+  MULT9X9:       0/     40     0%
+
+Max frequency for clock 'u_core.clk': 70.37 MHz (PASS at 27.00 MHz)

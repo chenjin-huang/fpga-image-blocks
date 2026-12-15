@@ -1,0 +1,30 @@
+
+7. Printing statistics.
+
+=== synth_top ===
+
+   Number of wires:                630
+   Number of wire bits:           1270
+   Number of public wires:         630
+   Number of public wire bits:    1270
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                855
+     ALU                            70
+     DFF                            46
+     DFFE                           26
+     DFFR                           14
+     GND                             1
+     IBUF                           13
+     LUT1                           35
+     LUT2                           55
+     LUT3                           73
+     LUT4                          272
+     MUX2_LUT5                     152
+     MUX2_LUT6                      64
+     MUX2_LUT7                      20
+     MUX2_LUT8                       4
+     OBUF                            9
+     VCC                             1
+

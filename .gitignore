@@ -1,0 +1,12 @@
+build/
+out/
+obj_dir/
+*.vcd
+*.fst
+*.fs
+*.bit
+__pycache__/
+p01_point_ops/model/point_ops
+p01_point_ops/vectors/*.hex
+p01_point_ops/vectors/*.png
+p01_point_ops/vectors/.stamp
