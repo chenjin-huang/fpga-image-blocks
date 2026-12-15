@@ -24,8 +24,8 @@ int main(int argc, char** argv) {
         std::fprintf(stderr, "usage: tb in.hex out.hex gain bias inv_en thr_en thr [bubble_pct] [wave.vcd]\n");
         return 2;
     }
-    Verilated::traceEverOn(true);
     auto ctx = std::make_unique<VerilatedContext>();
+    ctx->traceEverOn(true);  // must be set on the context before the model is created
     auto dut = std::make_unique<DUT>(ctx.get());
 
     // Config: each block only has some of these ports.
