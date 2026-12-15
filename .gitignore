@@ -10,3 +10,4 @@ p01_point_ops/model/point_ops
 p01_point_ops/vectors/*.hex
 p01_point_ops/vectors/*.png
 p01_point_ops/vectors/.stamp
+*.dot
